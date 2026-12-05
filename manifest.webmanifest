@@ -1,0 +1,8 @@
+{
+  "name": "Drop Alem — Airdrop OS",
+  "short_name": "Drop Alem",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0e16",
+  "theme_color": "#10131d"
+}
